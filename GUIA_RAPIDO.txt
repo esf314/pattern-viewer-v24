@@ -1,0 +1,6 @@
+GUIA RÁPIDO
+
+1) Cole 20–50 valores (mais antigo → mais recente).
+2) Adicione novos valores 1×1.
+3) Veja o Foco e a Confiança Reforçada.
+4) Use sliders para ajustar comportamento.
